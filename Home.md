@@ -2,7 +2,7 @@ Welcome to the RasPi wiki!
 
 # [Raspberry Pi 用のクロス開発環境](rasPi_cross_devenv.md)
 
-# [Linuxの構造構成](Linux_construction.md)
+# [Linuxの構成](Linux_construction.md)
 # [ユーザ空間とカーネル空間](address_space.md)
 # [システムコール](systemcall.md)
 # [ファイルシステム](filesystem.md)
