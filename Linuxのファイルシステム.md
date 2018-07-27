@@ -21,3 +21,4 @@
  * [【ざっくり概要】Linuxファイルシステムの種類や作成方法まとめ！](https://eng-entrance.com/linux-make-filesystem)
  * [第9回 Windowsのファイルシステムの概要とFATファイルシステム (1/2)](http://www.atmarkit.co.jp/ait/articles/1507/16/news034.html)
  * [File Allocation Table(wikipedia)](https://ja.wikipedia.org/wiki/File_Allocation_Table#VFAT)
+ * [ファイルシステム(NTFS、exFAT、FAT32、FAT16)の違いについて](http://faq.buffalo.jp/app/answers/detail/a_id/1079)
