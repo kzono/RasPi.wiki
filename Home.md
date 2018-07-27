@@ -12,3 +12,4 @@ Welcome to the RasPi wiki!
 ## [ブロックデバイス](block_device.md)
 ## [/dev/mem](dev_mem.md)
 ## [/dev/gpiomem【Raspberry Pi】](dev_gpiomem.md)
+# [sysfs](sysfs.md)
