@@ -1,6 +1,13 @@
 # ファイルシステムとは
 
 # OSとファイルシステム
+ファイルシステムにはたくさんの種類がある。OS毎に主に使われるファイルシステムの種類が異なる。
+時代の流れとともに、ファイルシステムも進化している。例えば、MS-DOSの時代は、ファイル名について以下のような制約があった。
+* 英数字とアンダーラインはOK,日本語などはダメ
+* ファイル名は8文字まで、拡張子は3文字まで
+ファイル名のほかに、ファイルシステムを特徴づけるものとして以下のような項目がある。
+* 一つのファイルの最大サイズ
+* 一つのディレクトリに格納できるファイルの最大数
 
 ## Linux
  * ext2/ext3/ext4
@@ -16,6 +23,7 @@
  * HFS Plus
  * APFS
 # 参考URL
+ * [ファイルシステム(wikipedia)](https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0)
  * [Apple ファイルシステムの詳細](https://developer.apple.com/jp/documentation/FileManagement/Conceptual/FileSystemProgrammingGuide/FileSystemDetails/FileSystemDetails.html)
  * [知っておきたいLinuxファイルシステムの概念](https://qiita.com/tutuz/items/539d429729d5819de0aa)
  * [【ざっくり概要】Linuxファイルシステムの種類や作成方法まとめ！](https://eng-entrance.com/linux-make-filesystem)
