@@ -1,4 +1,4 @@
-aaa
+/dev/mem は特殊ファイルである。
 
 # 参考URL
  * シリコンリナックス [デバイスドライバを書かずにIOを読み書きする](http://www.si-linux.co.jp/catwiki/index.php?UserLandIO)
