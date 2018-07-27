@@ -36,6 +36,11 @@ WindowsではNTFSがジャーナリング機能を持つ。MacOSでは、HFS+, A
  * APFS
 # Linux の仮想ファイルシステム(VFS)
 Linux はアプリケーションが具体的なファイルシステムの種類を意識せずに済むように仮想ファイルシステム VFS(Virtual File System)を利用している。
+
+[図1 ファイルシステムの位置](http://image.itmedia.co.jp/ait/articles/0305/20/r8g01.gif)
+
+[図5 書き込み時の流れ](http://image.itmedia.co.jp/ait/articles/0305/20/r8g05.gif)
+
 [VFSとファイルシステムの基礎技術 (2/2)](http://www.atmarkit.co.jp/ait/articles/0305/20/news002_2.html)
 # 参考URL
  * [ファイルシステム(wikipedia)](https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0)
