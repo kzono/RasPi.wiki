@@ -1,6 +1,6 @@
 Welcome to the RasPi wiki!
 
-# 開発環境
+# [Raspberry Pi 用のクロス開発環境](rasPi_cross_devenv.md)
 ホストPC上にクロス開発環境を構築する。
 VirtualBox上に Ubuntu をインストールする。Ubuntu に RasPi 用クロスコンパイラをインストールする。
 
@@ -13,7 +13,7 @@ VirtualBox上に Ubuntu をインストールする。Ubuntu に RasPi 用クロ
 -[【Ubuntu 18.04 LTS Server】ARMのGCCコンパイル環境を構築する
 ](https://www.yokoweb.net/2018/05/16/ubuntu-18_04-gcc-arm-install/)
 
-# [Linuxの構造](Linux_construction.md)
+# [Linuxの構造構成](Linux_construction.md)
 # [ユーザ空間とカーネル空間](address_space.md)
 # [システムコール](systemcall.md)
 # [ファイルシステム](filesystem.md)
