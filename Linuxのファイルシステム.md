@@ -18,7 +18,7 @@
 ext2 は非ジャーナリングファイルシステムで ext3,ext4 はジャーナリングファイルシステムである。
 XFS、JFSもジャーナリング機能を持つ。
 
-WindowsではNTFSがジャーナリング機能を持つ。
+WindowsではNTFSがジャーナリング機能を持つ。MacOSでは、APFSがジャーナリング機能を持つ。
 # OSとファイルシステム
 ## Linux
  * ext2/ext3/ext4
