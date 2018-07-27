@@ -44,6 +44,9 @@ Linux はアプリケーションが具体的なファイルシステムの種�
 
 > ![図5 書き込み時の流れ](http://image.itmedia.co.jp/ait/articles/0305/20/r8g05.gif)
 
+IBM Developper Works [Linux 仮想ファイルシステム・スイッチの徹底調査](https://www.ibm.com/developerworks/jp/linux/library/l-virtual-filesystem-switch/index.html) からの引用。
+
+![図 1. さまざまなファイルシステムとストレージ・デバイスに対して抽象化層が提供する統一されたインターフェース](https://www.ibm.com/developerworks/jp/linux/library/l-virtual-filesystem-switch/figure1.gif)
 
 # 参考URL
  * [ファイルシステム(wikipedia)](https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0)
